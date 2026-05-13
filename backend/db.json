@@ -1,0 +1,40 @@
+{
+  "todos": [
+    {
+      "id": "d89ee93b-85d9-4a31-bacd-bbc8a3539c2d",
+      "title": "Instagram ko'rish",
+      "description": "2 soat",
+      "completed": false
+    },
+    {
+      "id": "0ee13b0a-b9c8-48bd-9d5a-291231164934",
+      "title": "Kurslardan song dars qilish",
+      "description": "uxlashgacha",
+      "completed": false
+    },
+    {
+      "id": "7efb99bc-0393-449f-a2a5-340b9a4d4a06",
+      "title": "Miyyaga dam berish ",
+      "description": "kechasi ozro  2 soatcha",
+      "completed": false
+    },
+    {
+      "id": "55d579ea-e227-4fec-9280-3c88b405532d",
+      "title": "Dars qilish",
+      "description": "Har kuni",
+      "completed": false
+    },
+    {
+      "id": "b490f896-b607-4fa0-94e7-9ed57c6ffbd7",
+      "title": "Har hafta oxirida uyga ketish",
+      "description": "",
+      "completed": false
+    },
+    {
+      "id": "34d050f3-721d-4e84-a137-ae95f6025689",
+      "title": "Zor mukammal dasturchi bolish",
+      "description": "Xudo xohlasa xarakatdaman",
+      "completed": false
+    }
+  ]
+}
